@@ -7,7 +7,24 @@ from pathlib import Path
 from typing import TypedDict
 
 logger = logging.getLogger(__name__)
-SYMPTOMS_FILE = Path(__file__).resolve().parents[3] / "static_data" / "symptoms.json"
+
+
+class SymptomCatalogueError(RuntimeError):
+    """Raised when the symptom catalogue is unavailable or invalid."""
+
+
+def _resolve_symptoms_file(module_file: Path) -> Path:
+    """Resolve the catalogue from either the backend or repository root."""
+    module_path = module_file.resolve()
+    backend_path = module_path.parents[2] / "static_data" / "symptoms.json"
+    repository_path = module_path.parents[3] / "static_data" / "symptoms.json"
+    return next(
+        (path for path in (backend_path, repository_path) if path.is_file()),
+        backend_path,
+    )
+
+
+SYMPTOMS_FILE = _resolve_symptoms_file(Path(__file__))
 
 SEVERITY_KEYWORDS = {
     "mild": ("mild", "slight", "minor"),
@@ -261,20 +278,20 @@ def _load_symptoms() -> list[str]:
             symptoms = json.load(symptoms_file)
     except FileNotFoundError as error:
         logger.exception("Symptom catalogue is missing: %s", SYMPTOMS_FILE)
-        raise RuntimeError("Symptom catalogue file is missing") from error
+        raise SymptomCatalogueError("Symptom catalogue file is missing") from error
     except json.JSONDecodeError as error:
         logger.exception("Symptom catalogue contains invalid JSON")
-        raise RuntimeError("Symptom catalogue contains invalid JSON") from error
+        raise SymptomCatalogueError("Symptom catalogue contains invalid JSON") from error
     except OSError as error:
         logger.exception("Unable to read symptom catalogue")
-        raise RuntimeError("Unable to read symptom catalogue") from error
+        raise SymptomCatalogueError("Unable to read symptom catalogue") from error
 
     if not isinstance(symptoms, list) or any(
         not isinstance(symptom, str) or not symptom.strip()
         for symptom in symptoms
     ):
         logger.error("Symptom catalogue must be a JSON array of non-empty strings")
-        raise RuntimeError(
+        raise SymptomCatalogueError(
             "Symptom catalogue must be a JSON array of non-empty strings"
         )
     return symptoms
