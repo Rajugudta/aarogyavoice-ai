@@ -1,0 +1,6 @@
+{
+  "name": "AarogyaVoice AI",
+  "description": "Minimalist AI-powered voice-based patient triage platform with animated acoustic assessment, emergency prioritization, queue ticketing, and clinical analytics.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,202 @@
+[
+  {
+    "conditions": ["heart attack", "myocardial infarction"],
+    "min_severity": "mild",
+    "priority": "CRITICAL",
+    "esi_level": 1,
+    "department": "Emergency Department",
+    "reason": "Possible heart attack requires immediate emergency assessment."
+  },
+  {
+    "conditions": ["stroke", "facial droop", "one-sided weakness", "slurred speech"],
+    "min_severity": "mild",
+    "priority": "CRITICAL",
+    "esi_level": 1,
+    "department": "Emergency Department",
+    "reason": "Possible stroke requires immediate emergency assessment."
+  },
+  {
+    "conditions": ["sepsis", "septic shock"],
+    "min_severity": "mild",
+    "priority": "CRITICAL",
+    "esi_level": 1,
+    "department": "Emergency Department",
+    "reason": "Possible sepsis can deteriorate rapidly and needs immediate assessment."
+  },
+  {
+    "conditions": ["poisoning", "overdose", "swallowed poison"],
+    "min_severity": "mild",
+    "priority": "CRITICAL",
+    "esi_level": 1,
+    "department": "Emergency Department",
+    "reason": "Possible poisoning or overdose requires immediate emergency assessment."
+  },
+  {
+    "conditions": ["snake bite", "snakebite"],
+    "min_severity": "mild",
+    "priority": "CRITICAL",
+    "esi_level": 1,
+    "department": "Emergency Department",
+    "reason": "A snake bite may cause rapidly progressive toxicity and needs urgent assessment."
+  },
+  {
+    "conditions": ["pregnancy emergency", "ectopic pregnancy", "pregnancy bleeding", "severe pregnancy pain"],
+    "min_severity": "mild",
+    "priority": "CRITICAL",
+    "esi_level": 1,
+    "department": "Emergency Department",
+    "reason": "Possible pregnancy-related emergency requires immediate assessment."
+  },
+  {
+    "conditions": ["diabetic emergency", "diabetic ketoacidosis", "very low blood sugar", "very high blood sugar"],
+    "min_severity": "mild",
+    "priority": "CRITICAL",
+    "esi_level": 1,
+    "department": "Emergency Department",
+    "reason": "A serious blood glucose emergency requires immediate assessment."
+  },
+  {
+    "conditions": ["severe dehydration", "unable to keep fluids down", "dehydration with confusion"],
+    "min_severity": "mild",
+    "priority": "HIGH",
+    "esi_level": 2,
+    "department": "Emergency Department",
+    "reason": "Severe dehydration or inability to maintain fluids needs urgent assessment."
+  },
+  {
+    "conditions": ["dengue with bleeding", "dengue bleeding", "dengue and bleeding"],
+    "min_severity": "mild",
+    "priority": "CRITICAL",
+    "esi_level": 1,
+    "department": "Emergency Department",
+    "reason": "Bleeding with possible dengue is a warning sign requiring immediate assessment."
+  },
+  {
+    "conditions": ["difficulty breathing", "breathing difficulty", "shortness of breath", "unable to breathe"],
+    "min_severity": "mild",
+    "priority": "HIGH",
+    "esi_level": 2,
+    "department": "Emergency Department",
+    "reason": "Breathing difficulty can indicate a time-sensitive emergency."
+  },
+  {
+    "conditions": ["asthma attack", "severe asthma", "asthma with difficulty breathing"],
+    "min_severity": "mild",
+    "priority": "HIGH",
+    "esi_level": 2,
+    "department": "Emergency Department",
+    "reason": "An acute asthma attack may impair breathing and needs urgent assessment."
+  },
+  {
+    "conditions": ["chest pain", "chest pressure", "chest tightness"],
+    "min_severity": "mild",
+    "priority": "HIGH",
+    "esi_level": 2,
+    "department": "Emergency Department",
+    "reason": "New or unexplained chest pain needs urgent assessment to exclude a serious cause."
+  },
+  {
+    "conditions": ["trauma", "major injury", "serious accident", "head injury"],
+    "min_severity": "mild",
+    "priority": "HIGH",
+    "esi_level": 2,
+    "department": "Emergency Department",
+    "reason": "Significant trauma or head injury requires urgent assessment."
+  },
+  {
+    "conditions": ["burns", "severe burn", "large burn", "chemical burn", "electrical burn"],
+    "min_severity": "severe",
+    "priority": "HIGH",
+    "esi_level": 2,
+    "department": "Emergency Department",
+    "reason": "Severe, extensive, chemical, or electrical burns require urgent assessment."
+  },
+  {
+    "conditions": ["fracture", "broken bone", "suspected fracture"],
+    "min_severity": "mild",
+    "priority": "MEDIUM",
+    "esi_level": 3,
+    "department": "Emergency Department",
+    "reason": "A suspected fracture needs timely examination and appropriate imaging."
+  },
+  {
+    "conditions": ["pneumonia", "lung infection"],
+    "min_severity": "moderate",
+    "priority": "MEDIUM",
+    "esi_level": 3,
+    "department": "Emergency Department",
+    "reason": "Possible pneumonia needs timely clinical assessment, especially if symptoms worsen."
+  },
+  {
+    "conditions": ["high fever", "very high fever"],
+    "min_severity": "moderate",
+    "priority": "MEDIUM",
+    "esi_level": 3,
+    "department": "Urgent Care",
+    "reason": "Persistent or concerning fever should receive timely clinical assessment."
+  },
+  {
+    "conditions": ["covid", "COVID-19", "coronavirus"],
+    "min_severity": "moderate",
+    "priority": "MEDIUM",
+    "esi_level": 3,
+    "department": "Urgent Care",
+    "reason": "Moderate COVID-like symptoms should receive timely clinical assessment."
+  },
+  {
+    "conditions": ["dengue", "suspected dengue"],
+    "min_severity": "moderate",
+    "priority": "MEDIUM",
+    "esi_level": 3,
+    "department": "Emergency Department",
+    "reason": "Possible dengue requires timely evaluation and monitoring for warning signs."
+  },
+  {
+    "conditions": ["high fever", "very high fever"],
+    "min_severity": "severe",
+    "priority": "HIGH",
+    "esi_level": 2,
+    "department": "Emergency Department",
+    "reason": "Severe fever or fever with marked deterioration needs urgent assessment."
+  },
+  {
+    "conditions": ["covid", "COVID-19", "coronavirus"],
+    "min_severity": "severe",
+    "priority": "HIGH",
+    "esi_level": 2,
+    "department": "Emergency Department",
+    "reason": "Severe COVID-like illness needs urgent assessment for complications."
+  },
+  {
+    "conditions": ["high fever", "very high fever"],
+    "min_severity": "mild",
+    "priority": "MEDIUM",
+    "esi_level": 3,
+    "department": "General Medicine",
+    "reason": "Fever without severe warning signs should receive timely medical evaluation."
+  },
+  {
+    "conditions": ["covid", "COVID-19", "coronavirus"],
+    "min_severity": "mild",
+    "priority": "LOW",
+    "esi_level": 4,
+    "department": "General Medicine",
+    "reason": "Mild COVID-like symptoms can be assessed by General Medicine; seek urgent care if breathing or other severe symptoms develop."
+  },
+  {
+    "conditions": ["burns", "minor burn"],
+    "min_severity": "mild",
+    "priority": "LOW",
+    "esi_level": 4,
+    "department": "General Medicine",
+    "reason": "A minor burn without severe features can receive non-emergency medical assessment."
+  },
+  {
+    "conditions": ["mild illness", "mild symptoms"],
+    "min_severity": "mild",
+    "priority": "LOW",
+    "esi_level": 5,
+    "department": "General Medicine",
+    "reason": "Reported mild symptoms without an emergency rule can be assessed in General Medicine."
+  }
+]
