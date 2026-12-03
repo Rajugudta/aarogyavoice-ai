@@ -153,7 +153,7 @@ Doctor Summary
 Clone the repository:
 
 ```bash
-git clone <repository-url>
+git clone https://github.com/Rajugudta/aarogyavoice-ai.git
 ```
 
 Navigate to project:
